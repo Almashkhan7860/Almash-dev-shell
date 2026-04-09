@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuristic Terminal Portfolio</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;600&family=Orbitron:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Parallax Background -->
+    <div class="parallax-bg" id="parallax-bg"></div>
+
+    <!-- Interactive Particles -->
+    <div id="particles-js" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;"></div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="logo">
+            <span class="terminal-prompt">></span>&nbsp;<span class="glitch-logo" data-text="A_K">A_K</span><span
+                class="cursor-blink">_</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#hero">01. Hero</a></li>
+            <li><a href="#journey">02. Journey</a></li>
+            <li><a href="#skills">03. Skills</a></li>
+            <li><a href="#services">04. Services</a></li>
+            <li><a href="#projects">05. Projects</a></li>
+            <li><a href="#logs">06. Logs</a></li>
+            <li><a href="#inquiry">07. Inquiry</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-text" data-aos="fade-right" data-aos-duration="1000">
+                <p class="greeting">> INIT_SEQUENCE: HELLO_WORLD</p>
+                <h1>I am <span id="typed-name" class="neon-text-blue"></span></h1>
+                <h2 class="neon-text-purple">Full-Stack Architect & Cyber-Enthusiast</h2>
+                <p class="description">Crafting ultra-modern digital experiences through state-of-the-art web
+                    technologies and futuristic design patterns.</p>
+                <div class="terminal-btn-group">
+                    <a href="#projects" class="btn glass-btn glowing-border pulse-btn">Deploy System <i
+                            class="fas fa-rocket"></i></a>
+                </div>
+            </div>
+            <div class="hero-card-wrapper" data-aos="fade-left" data-aos-duration="1200">
+                <!-- Vanilla Tilt Card for 3D Effect -->
+                <div class="glass-card profile-card" data-tilt data-tilt-glare data-tilt-max-glare="0.5">
+                    <div class="card-inner">
+                        <div class="profile-img-container">
+                            <div class="profile-img"></div>
+                        </div>
+                        <h3> Mr_Almash</h3>
+                        <p class="level">Level 99 Developer</p>
+                        <div class="tech-stack-mini">
+                            <span><i class="fab fa-js"></i></span>
+                            <span><i class="fab fa-react"></i></span>
+                            <span><i class="fab fa-node"></i></span>
+                            <span><i class="fab fa-python"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Journey Timeline -->
+    <section id="journey" class="timeline-section" style="padding: 100px 0;">
+        <div class="section-title text-center" data-aos="fade-down" style="text-align: center; margin-bottom: 50px;">
+            <h2><span class="terminal-prompt">></span> SYS.LOG // LEARNING_JOURNEY</h2>
+        </div>
+        <div class="timeline-container container">
+            <div class="neon-line"></div>
+
+            <div class="timeline-node left" data-aos="fade-right">
+                <div class="node-content glass-card">
+                    <h3 class="neon-text-blue" style="margin-bottom: 10px;">2024</h3>
+                    <p style="color: #a8b2d1;">Started BCA at IMR. Initialized core programming fundamentals.</p>
+                </div>
+            </div>
+
+            <div class="timeline-node right" data-aos="fade-left">
+                <div class="node-content glass-card">
+                    <h3 class="neon-text-purple" style="margin-bottom: 10px;">2025</h3>
+                    <p style="color: #a8b2d1;">Mastered Python & Kali Linux. Penetration testing protocols engaged.</p>
+                </div>
+            </div>
+
+            <div class="timeline-node left" data-aos="fade-right">
+                <div class="node-content glass-card">
+                    <h3 class="neon-text-blue" style="margin-bottom: 10px;">2026</h3>
+                    <p style="color: #a8b2d1;">Led Agri-Guard AI Project. High-end automation architecture compiled.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="section-title" data-aos="fade-up">
+            <h2><span class="terminal-prompt">></span> SCANNING_SKILLS...</h2>
+        </div>
+
+        <div class="skills-cloud container">
+            <!-- Populated via Javascript -->
+            <div id="skills-container" class="skills-grid" data-aos="zoom-in" data-aos-duration="1000"></div>
+        </div>
+    </section>
+
+    <!-- Core Services Section -->
+    <section id="services" class="services-section" style="padding: 100px 0;">
+        <div class="section-title" data-aos="fade-up" style="text-align: center; margin-bottom: 50px;">
+            <h2><span class="terminal-prompt">></span> EXECUTE // CORE_SERVICES</h2>
+        </div>
+        <div class="services-grid container">
+            <div class="service-card glass-card" data-aos="zoom-in" data-aos-delay="0"
+                onclick="openServiceModal('Security Audits')" style="cursor:pointer;">
+                <div class="scan-line"></div>
+                <i class="fas fa-shield-alt"
+                    style="color: var(--neon-purple); font-size: 3rem; margin-bottom: 1rem;"></i>
+                <h3 class="neon-text-blue" style="margin: 15px 0;">Security Audits</h3>
+                <p style="color: #a8b2d1;">Comprehensive vulnerability assessments and penetration testing protocols.
+                </p>
+            </div>
+            <div class="service-card glass-card" data-aos="zoom-in" data-aos-delay="50"
+                onclick="openServiceModal('Full-Stack Dev')" style="cursor:pointer;">
+                <div class="scan-line"></div>
+                <i class="fas fa-code" style="color: var(--neon-blue); font-size: 3rem; margin-bottom: 1rem;"></i>
+                <h3 class="neon-text-purple" style="margin: 15px 0;">Full-Stack Dev</h3>
+                <p style="color: #a8b2d1;">Architecting robust, scalable, and secure backend systems with sleek UI/UX.
+                </p>
+            </div>
+            <div class="service-card glass-card" data-aos="zoom-in" data-aos-delay="100"
+                onclick="openServiceModal('Python Automation')" style="cursor:pointer;">
+                <div class="scan-line"></div>
+                <i class="fab fa-python" style="color: #4B8BBE; font-size: 3rem; margin-bottom: 1rem;"></i>
+                <h3 class="neon-text-blue" style="margin: 15px 0;">Python Automation</h3>
+                <p style="color: #a8b2d1;">Deploying intelligent bots, scraping pipelines, and task automation scripts.
+                </p>
+            </div>
+            <div class="service-card glass-card" data-aos="zoom-in" data-aos-delay="150"
+                onclick="openServiceModal('Database Architecture')" style="cursor:pointer;">
+                <div class="scan-line"></div>
+                <i class="fas fa-database" style="color: #47A248; font-size: 3rem; margin-bottom: 1rem;"></i>
+                <h3 class="neon-text-purple" style="margin: 15px 0;">Database Architecture</h3>
+                <p style="color: #a8b2d1;">Optimized SQL/NoSQL schema design, indexing, and high-availability setups.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="section-title" data-aos="fade-up">
+            <h2><span class="terminal-prompt">></span> EXECUTE: PROJECTS</h2>
+        </div>
+
+        <div class="projects-gallery container">
+            <div class="project-glass-card" data-aos="fade-up" data-aos-delay="100" data-tilt data-tilt-scale="1.05"
+                onclick="openModal('Agri-Guard AI', 'An advanced AI system using deep learning to identify diseases on farming crops. It provides farmers with immediate insights and treatment recommendations.', 'Python, React, TensorFlow')">
+                <div class="project-image neon-glow-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80')">
+                </div>
+                <div class="project-content">
+                    <h3>Agri-Guard AI</h3>
+                    <p>AI-driven crop disease recognition system.</p>
+                    <div class="tags">
+                        <span class="glow-badge">Python</span>
+                        <span class="glow-badge">React</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-glass-card" data-aos="fade-up" data-aos-delay="200" data-tilt data-tilt-scale="1.05"
+                onclick="openModal('Ethical Hacking Lab', 'A comprehensive suite of custom pentesting tools designed for automated vulnerability scanning, payload delivery, and advanced network reconnaissance.', 'Kali Linux, Bash, Python')">
+                <div class="project-image neon-glow-img" style="background-image: url('lab.png')"></div>
+                <div class="project-content">
+                    <h3>Ethical Hacking Lab</h3>
+                    <p>Advanced toolkit for network pentesting.</p>
+                    <div class="tags">
+                        <span class="glow-badge">Kali Linux</span>
+                        <span class="glow-badge">Bash</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-glass-card" data-aos="fade-up" data-aos-delay="300" data-tilt data-tilt-scale="1.05"
+                onclick="openModal('Stock Trader Bot', 'Automated trading bot executing algorithms on live market data. Features deep data analysis models for stocks like Suzlon and Yes Bank.', 'Python, Pandas, REST APIs')">
+                <div class="project-image neon-glow-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=600&q=80')">
+                </div>
+                <div class="project-content">
+                    <h3>Stock Trader Bot</h3>
+                    <p>Data analysis & algo-trading for Suzlon & Yes Bank.</p>
+                    <div class="tags">
+                        <span class="glow-badge">Python</span>
+                        <span class="glow-badge">Pandas</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-glass-card" data-aos="fade-up" data-aos-delay="400" data-tilt data-tilt-scale="1.05"
+                onclick="openModal('[root@SYS.dev: ~]$ python3 keylogger.py -d hidden', 'A custom tool built using the \'pynput\' library that stealthily records every keystroke and saves it locally to a text file. NOTE: This project is strictly for educational and security awareness purposes.', 'Python, pynput, Security, Forensics')">
+                <div class="project-image neon-glow-img terminal-img-style">
+                    <div class="terminal-img-content">
+                        <i class="fas fa-lock" style="font-size: 2.5rem; color: #ff5f56; margin-bottom: 10px;"></i>
+                        <h4
+                            style="color: #ff5f56; font-family: var(--font-display); letter-spacing: 2px; text-shadow: 0 0 10px red;">
+                            ALERT: KEYS RECORDING</h4>
+                        <p
+                            style="color: var(--neon-blue); font-family: var(--font-terminal); font-size: 0.8rem; margin-top: 15px;">
+                            > tail -f keystrokes.log<br>> initiating capture sequence...</p>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 style="font-family: var(--font-terminal); font-size: 1rem;"><span
+                            class="terminal-prompt">[root@SYS.dev: ~]$</span> python3 keylogger...</h3>
+                    <p>Educational tool built to log keystrokes using pynput.</p>
+                    <div class="tags">
+                        <span class="glow-badge">Python</span>
+                        <span class="glow-badge">pynput</span>
+                        <span class="glow-badge"
+                            style="border-color: #ff5f56 !important; color: #ff5f56 !important; text-shadow: 0 0 5px #ff5f56; box-shadow: 0 0 8px rgba(255, 95, 86, 0.3);">Security</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-glass-card" data-aos="fade-up" data-aos-delay="500" data-tilt data-tilt-scale="1.05"
+                onclick="openModal('[root@SYS.dev: ~]$ scan_ports -i 192.168.1.1', 'This tool scans open ports on an IP address using the \'Socket\' library. This is the first step in finding out the weakness of the network.', 'Python, Socket, Networking, Kali Linux')">
+                <div class="project-image neon-glow-img terminal-img-style matrix-glow">
+                    <div class="terminal-img-content" style="align-items: flex-start; text-align: left; padding: 15px;">
+                        <p
+                            style="color: #a8b2d1; font-family: var(--font-terminal); font-size: 0.8rem; margin-bottom: 5px; width: 100%;">
+                            > Target: <span style="color: #fff;">192.168.1.1</span><br>
+                            > Scanning TCP ports...
+                        </p>
+                        <ul
+                            style="list-style: none; color: #27c93f; font-family: var(--font-terminal); font-size: 0.85rem; margin-top: 5px; width: 100%; padding: 0; line-height: 1.6; text-shadow: 0 0 5px rgba(39, 201, 63, 0.5);">
+                            <li><i class="fas fa-network-wired" style="font-size: 0.8rem; margin-right: 5px;"></i>Port
+                                22/tcp <span style="float: right;">[OPEN]</span></li>
+                            <li><i class="fas fa-network-wired" style="font-size: 0.8rem; margin-right: 5px;"></i>Port
+                                80/tcp <span style="float: right;">[OPEN]</span></li>
+                            <li><i class="fas fa-network-wired" style="font-size: 0.8rem; margin-right: 5px;"></i>Port
+                                443/tcp <span style="float: right;">[OPEN]</span></li>
+                            <li><i class="fas fa-network-wired" style="font-size: 0.8rem; margin-right: 5px;"></i>Port
+                                3306/tcp<span style="float: right;">[OPEN]</span></li>
+                        </ul>
+                        <p
+                            style="color: #27c93f; font-family: var(--font-display); letter-spacing: 1.5px; font-size: 0.75rem; margin-top: auto; text-transform: uppercase; width: 100%; text-align: center; text-shadow: 0 0 8px rgba(39, 201, 63, 0.8); font-weight: bold;">
+                            [ Scan Complete ]</p>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 style="font-family: var(--font-terminal); font-size: 1rem;"><span
+                            class="terminal-prompt">[root@SYS.dev: ~]$</span> scan_ports...</h3>
+                    <p>Network port scanner built to detect open ports via Socket.</p>
+                    <div class="tags">
+                        <span class="glow-badge"
+                            style="border-color: #27c93f !important; color: #27c93f !important; text-shadow: 0 0 5px #27c93f; box-shadow: 0 0 8px rgba(39,201,63,0.3);">Python</span>
+                        <span class="glow-badge">Socket</span>
+                        <span class="glow-badge"
+                            style="border-color: #27c93f !important; color: #27c93f !important; text-shadow: 0 0 5px #27c93f; box-shadow: 0 0 8px rgba(39,201,63,0.3);">Networking</span>
+                        <span class="glow-badge">Kali Linux</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-glass-card" data-aos="fade-up" data-aos-delay="600" data-tilt data-tilt-scale="1.05"
+                onclick="openModal('[root@SYS.dev: ~]$ ./password_checker', 'A Python-based tool that scans the password using \'Regex\' and states its strength (Weak, Medium, Strong). It is a basic but important tool for security.', 'Python, Regex, OSINT')">
+                <div class="project-image neon-glow-img terminal-img-style warning-glow">
+                    <div class="terminal-img-content" style="align-items: center; text-align: center; padding: 20px;">
+                        <i class="fas fa-shield-alt"
+                            style="font-size: 2rem; color: #ffbd2e; margin-bottom: 10px; text-shadow: 0 0 10px rgba(255,189,46,0.6);"></i>
+                        <p
+                            style="color: #a8b2d1; font-family: var(--font-terminal); font-size: 0.8rem; margin-bottom: 15px; text-transform: uppercase;">
+                            Awaiting Input...</p>
+
+                        <div
+                            style="background: rgba(255,255,255,0.05); border: 1px solid #ffbd2e; border-radius: 5px; padding: 8px 15px; width: 95%; font-family: var(--font-terminal); color: #fff; text-align: left; margin-bottom: 15px; box-shadow: inset 0 0 10px rgba(255,189,46,0.2);">
+                            P@$$w0rd_XyZ<span class="cursor-blink" style="color: #ffbd2e;">_</span>
+                        </div>
+
+                        <!-- Progress Bar -->
+                        <div
+                            style="width: 95%; background: rgba(5,5,10,0.5); height: 8px; border-radius: 4px; overflow: hidden; margin-bottom: 5px; box-shadow: inset 0 1px 3px rgba(0,0,0,0.8); border: 1px solid rgba(255,255,255,0.1);">
+                            <div
+                                style="width: 75%; background: linear-gradient(90deg, #ff5f56, #ffbd2e, #27c93f); height: 100%; box-shadow: 0 0 10px #27c93f;">
+                            </div>
+                        </div>
+                        <p
+                            style="color: #27c93f; font-family: var(--font-display); font-size: 0.75rem; letter-spacing: 1px; text-transform: uppercase; text-shadow: 0 0 5px #27c93f; margin-top: 5px;">
+                            Strength: Strong</p>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 style="font-family: var(--font-terminal); font-size: 1rem;"><span
+                            class="terminal-prompt">[root@SYS.dev: ~]$</span> ./password_checker</h3>
+                    <p>Python script scanning password strength using complex Regex algorithms.</p>
+                    <div class="tags">
+                        <span class="glow-badge"
+                            style="border-color: #ffbd2e !important; color: #ffbd2e !important; text-shadow: 0 0 5px #ffbd2e; box-shadow: 0 0 8px rgba(255,189,46,0.3);">Python</span>
+                        <span class="glow-badge">Regex</span>
+                        <span class="glow-badge"
+                            style="border-color: #ffbd2e !important; color: #ffbd2e !important; text-shadow: 0 0 5px #ffbd2e; box-shadow: 0 0 8px rgba(255,189,46,0.3);">OSINT</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- System Logs / Testimonials -->
+    <section id="logs" class="logs-section" style="padding: 100px 0;">
+        <div class="section-title" data-aos="fade-down" style="text-align: center; margin-bottom: 50px;">
+            <h2><span class="terminal-prompt">></span> tail -f /var/log/testimonials.log</h2>
+        </div>
+        <div class="terminal-log-container container glass-card" data-aos="fade-up"
+            style="max-width: 800px; padding: 0; overflow: hidden; border-radius: 12px; background: rgba(10, 10, 15, 0.95); border: 1px solid var(--neon-blue); box-shadow: 0 0 15px rgba(0, 240, 255, 0.2);">
+            <div class="terminal-header"
+                style="display: flex; align-items: center; justify-content: flex-start; padding: 12px 15px; border-bottom: 1px solid rgba(0, 240, 255, 0.2); background: rgba(0,0,0,0.5);">
+                <span class="terminal-btn red"></span>
+                <span class="terminal-btn yellow"></span>
+                <span class="terminal-btn green"></span>
+                <div class="terminal-title" style="margin-left: 10px; font-family: var(--font-display); color: #fff;">
+                    Sys.Access // LOG_READING</div>
+            </div>
+            <div class="terminal-body log-output"
+                style="padding: 25px; line-height: 1.8; font-family: var(--font-terminal); text-align: left;">
+                <div class="log-line">
+                    <span style="color: #8892b0;">[2026-04-02]</span>
+                    <span style="color: #27c93f; font-weight: bold;">SUCCESS:</span>
+                    <span class="log-msg" style="color: var(--text-main);">Project Agri-Guard AI delivered by Lead
+                        Almash.</span>
+                </div>
+                <div class="log-line">
+                    <span style="color: #8892b0;">[2026-04-04]</span>
+                    <span style="color: var(--neon-blue); font-weight: bold;">INFO: </span>
+                    <span class="log-msg" style="color: var(--text-main);">"Almash's backend structure is flawlessly
+                        optimized." <span style="color:var(--neon-purple);">-- SysAdmin_X</span></span>
+                </div>
+                <div class="log-line" style="margin-bottom: 20px;">
+                    <span style="color: #8892b0;">[2026-04-05]</span>
+                    <span style="color: #ff5f56; font-weight: bold;">SECURITY:</span>
+                    <span class="log-msg" style="color: var(--text-main);">"Highly creative penetration testing
+                        strategies spotted." <span style="color:var(--neon-purple);">-- RedTeam_Leader</span></span>
+                </div>
+                <div class="log-line cursor-blink" style="font-weight: bold;">_</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terminal Style Modal -->
+    <div id="project-modal" class="terminal-modal-overlay">
+        <div class="terminal-modal-content">
+            <div class="terminal-header">
+                <span class="terminal-btn red" onclick="closeModal()"></span>
+                <span class="terminal-btn yellow"></span>
+                <span class="terminal-btn green"></span>
+                <div class="terminal-title">root@SYS.dev: ~/projects</div>
+            </div>
+            <div class="terminal-body">
+                <p class="modal-line">> <span class="neon-text-blue">cd</span> <span id="modal-project-name"></span></p>
+                <p class="modal-line">> <span class="neon-text-blue">cat</span> details.txt</p>
+                <p class="modal-desc" id="modal-project-desc"></p>
+                <p class="modal-line">> <span class="neon-text-blue">ls</span> TECH_STACK_</p>
+                <p class="modal-tech" id="modal-project-tech"></p>
+                <p class="modal-line cursor-blink">_</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Skill Terminal Modal -->
+    <div id="skill-modal" class="skill-modal-overlay">
+        <div class="skill-modal-content glass-panel">
+            <div class="terminal-header"
+                style="justify-content: flex-start; padding: 12px 15px; border-bottom: 1px solid rgba(0, 240, 255, 0.2);">
+                <span class="terminal-btn red"></span>
+                <span class="terminal-btn yellow"></span>
+                <span class="terminal-btn green"></span>
+                <div class="terminal-title" style="margin-left: 10px;">Sys.Access // SKILL_DATA</div>
+                <div class="close-btn-text" onclick="closeSkillModal()">[ X ] EXIT</div>
+            </div>
+            <div class="terminal-body" style="padding: 25px; max-height: 75vh; overflow-y: auto;">
+                <h3 id="skill-modal-title" class="neon-text-blue"
+                    style="margin-bottom: 20px; font-family: var(--font-terminal); font-size: 1.3rem;">[root@SYS.dev:
+                    ~]$ learn --Skill</h3>
+
+                <h4 style="color: var(--neon-purple); margin-bottom: 10px; font-size: 1.1rem; letter-spacing: 1px;">>
+                    RECONNAISSANCE // Roadmap</h4>
+                <ul id="skill-modal-roadmap"
+                    style="list-style: none; padding-left: 15px; margin-bottom: 25px; color: #a8b2d1; border-left: 2px solid rgba(0, 240, 255, 0.3); font-size: 0.95rem; line-height: 1.8;">
+                    <!-- Dynamic Data -->
+                </ul>
+
+                <h4 style="color: var(--neon-purple); margin-bottom: 10px; font-size: 1.1rem; letter-spacing: 1px;">>
+                    EXPLOITATION // Quick Notes</h4>
+                <ul id="skill-modal-notes"
+                    style="list-style: square; padding-left: 25px; margin-bottom: 25px; color: #a8b2d1; font-size: 0.95rem; line-height: 1.6;">
+                    <!-- Dynamic Data -->
+                </ul>
+
+                <h4 style="color: var(--neon-purple); margin-bottom: 10px; font-size: 1.1rem; letter-spacing: 1px;">>
+                    UPLINK // Resources</h4>
+                <div id="skill-modal-resources" style="padding-left: 15px; font-size: 0.95rem;">
+                    <!-- Dynamic Data -->
+                </div>
+
+                <div style="margin-top: 35px; text-align: center;">
+                    <button class="btn glowing-border download-notes-btn" id="download-notes-btn"
+                        style="background: rgba(10, 10, 15, 0.8); cursor: pointer; padding: 12px 25px; border-radius: 8px; font-family: var(--font-terminal); color: #27c93f; border: 1px solid #27c93f; transition: all 0.3s; font-size: 0.95rem; box-shadow: 0 0 10px rgba(39, 201, 63, 0.2);">
+                        <i class="fas fa-download"></i> Download Full Notes
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Service Tech Stack Terminal Modal -->
+    <div id="service-modal" class="service-modal-overlay">
+        <div class="service-modal-content glass-panel">
+            <div class="terminal-header"
+                style="justify-content: flex-start; padding: 12px 15px; border-bottom: 1px solid rgba(157, 78, 221, 0.3);">
+                <span class="terminal-btn red" onclick="closeServiceModal()"></span>
+                <span class="terminal-btn yellow"></span>
+                <span class="terminal-btn green"></span>
+                <div class="terminal-title" style="margin-left: 10px;">root@SYS.dev: ~/services</div>
+                <div class="close-btn-text" onclick="closeServiceModal()">[ X ] EXIT</div>
+            </div>
+            <div class="terminal-body" style="padding: 25px; max-height: 75vh; overflow-y: auto;">
+                <p class="modal-line" style="margin-bottom: 5px; color: #8892b0;">> <span
+                        class="neon-text-blue">exec</span> --service <span id="service-modal-cmd"
+                        class="neon-text-purple"></span></p>
+                <p class="modal-line" style="margin-bottom: 20px; color: #8892b0;">> <span
+                        class="neon-text-blue">cat</span> tech_stack.log</p>
+                <h3 id="service-modal-title" class="neon-text-blue"
+                    style="margin-bottom: 25px; font-family: var(--font-display); font-size: 1.2rem; letter-spacing: 2px; text-transform: uppercase;">
+                </h3>
+                <div id="service-modal-categories">
+                    <!-- Dynamically populated -->
+                </div>
+                <p class="modal-line cursor-blink" style="margin-top: 25px; font-size: 1rem;">_</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== INITIATE PROJECT / SERVICE INQUIRY SECTION ========== -->
+    <section id="inquiry" class="inquiry-section" style="padding: 100px 0;">
+        <div class="section-title" data-aos="fade-up" style="text-align: center; margin-bottom: 20px;">
+            <h2><span class="terminal-prompt">></span> INITIATE_PROJECT</h2>
+        </div>
+        <p style="text-align:center; color:#8892b0; font-family:var(--font-terminal); margin-bottom:50px; font-size:0.95rem;"
+            data-aos="fade-up" data-aos-delay="100">> Select a service module to begin your request...</p>
+
+        <div class="inquiry-container container">
+            <!-- Step 1: Service Selection Cards -->
+            <div class="inquiry-grid" data-aos="zoom-in" data-aos-delay="150">
+
+                <div class="inquiry-card" id="inq-fullstack" onclick="selectInquiryService(this, 'Full-Stack App')">
+                    <div class="inquiry-scan-line"></div>
+                    <i class="fas fa-layer-group"></i>
+                    <span class="inq-label">[Full-Stack App]</span>
+                    <span class="inq-sub">React · Node · Deploy</span>
+                </div>
+
+                <div class="inquiry-card" id="inq-bizweb" onclick="selectInquiryService(this, 'Business Website')">
+                    <div class="inquiry-scan-line"></div>
+                    <i class="fas fa-globe"></i>
+                    <span class="inq-label">[Business Website]</span>
+                    <span class="inq-sub">UI/UX · SEO · Responsive</span>
+                </div>
+
+                <div class="inquiry-card" id="inq-pyauto" onclick="selectInquiryService(this, 'Python Automation')">
+                    <div class="inquiry-scan-line"></div>
+                    <i class="fab fa-python"></i>
+                    <span class="inq-label">[Python Automation]</span>
+                    <span class="inq-sub">Bots · Scrapers · Scripts</span>
+                </div>
+
+                <div class="inquiry-card" id="inq-security"
+                    onclick="selectInquiryService(this, 'Security Consultation')">
+                    <div class="inquiry-scan-line"></div>
+                    <i class="fas fa-user-secret"></i>
+                    <span class="inq-label">[Security Consultation]</span>
+                    <span class="inq-sub">Pentest · Audit · Recon</span>
+                </div>
+
+            </div>
+
+            <!-- Step 2: Terminal Form (slides down on selection) -->
+            <div id="inquiry-form-wrapper" class="inquiry-form-wrapper">
+                <div class="inquiry-terminal glass-panel">
+                    <div class="terminal-header"
+                        style="justify-content:flex-start; padding:12px 15px; border-bottom:1px solid rgba(0,240,255,0.2);">
+                        <span class="terminal-btn red"></span>
+                        <span class="terminal-btn yellow"></span>
+                        <span class="terminal-btn green"></span>
+                        <div class="terminal-title" style="margin-left:10px;">root@client: ~/new_request</div>
+                    </div>
+                    <div class="terminal-body" style="padding:30px;">
+                        <p style="color:#8892b0; margin-bottom:5px; font-size:0.9rem;">>
+                            <span class="neon-text-blue">init</span> --module
+                            <span id="inq-selected-label" class="neon-text-purple" style="font-weight:bold;"></span>
+                        </p>
+                        <p style="color:#8892b0; margin-bottom:25px; font-size:0.9rem;">>
+                            <span class="neon-text-blue">fill</span> request_form.json
+                        </p>
+
+                        <form id="inquiry-form" onsubmit="submitInquiry(event)">
+                            <!-- Hidden selected service field -->
+                            <input type="hidden" id="inq-service-field" name="service" value="">
+
+                            <!-- Name -->
+                            <div class="inq-field-group">
+                                <label class="inq-field-label">
+                                    <span class="inq-prompt">[root@client: ~]$</span> enter_name
+                                </label>
+                                <input type="text" id="inq-name" name="name" class="inq-input"
+                                    placeholder="Your full name..." required autocomplete="off">
+                            </div>
+
+                            <!-- Email -->
+                            <div class="inq-field-group">
+                                <label class="inq-field-label">
+                                    <span class="inq-prompt">[root@client: ~]$</span> enter_email
+                                </label>
+                                <input type="email" id="inq-email" name="email" class="inq-input"
+                                    placeholder="your@email.com" required autocomplete="off">
+                            </div>
+
+                            <!-- Project Details -->
+                            <div class="inq-field-group">
+                                <label class="inq-field-label">
+                                    <span class="inq-prompt">[root@client: ~]$</span> describe_project
+                                </label>
+                                <textarea id="inq-details" name="message" class="inq-textarea" rows="5"
+                                    placeholder="Describe your project requirements, timeline, budget..."
+                                    required></textarea>
+                            </div>
+
+                            <!-- Submit -->
+                            <div style="display:flex; align-items:center; gap:20px; margin-top:10px; flex-wrap:wrap;">
+                                <button type="submit" class="btn inq-submit-btn" id="inq-submit-btn">
+                                    <i class="fas fa-paper-plane"></i>&nbsp; Deploy Request
+                                </button>
+                                <span id="inq-sending"
+                                    style="display:none; color:#ffbd2e; font-family:var(--font-terminal); font-size:0.9rem;">
+                                    <i class="fas fa-spinner fa-spin"></i> Encrypting &amp; Sending...
+                                </span>
+                            </div>
+                        </form>
+
+                        <!-- Success Message -->
+                        <div id="inq-success" class="inq-success-msg" style="display:none;">
+                            <span style="color:#27c93f;"><i class="fas fa-check-circle"></i> [SYSTEM]:</span>
+                            &nbsp;Request Encrypted &amp; Sent Successfully.
+                            <br><span style="color:#8892b0; font-size:0.85rem; margin-top:8px; display:block;">>
+                                Awaiting response within 24 hours...</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MISSION CONTROL: START A PROJECT ========== -->
+    <section id="mission-control" class="mc-section">
+        <div class="container mc-container">
+
+            <div class="section-title" data-aos="fade-up" style="text-align:center; margin-bottom:12px;">
+                <h2><span class="terminal-prompt">></span> MISSION_CONTROL</h2>
+            </div>
+            <p class="mc-subtitle" data-aos="fade-up" data-aos-delay="80">
+                > Initializing secure channel... Select a project module to begin.
+            </p>
+
+            <!-- Step 1: 4 Category Cards -->
+            <div class="mc-grid" data-aos="zoom-in" data-aos-delay="150">
+
+                <button class="mc-card" id="mc-fullstack" onclick="mcSelectCategory(this,'Full-Stack App')">
+                    <div class="mc-scan"></div>
+                    <i class="fas fa-layer-group"></i>
+                    <span class="mc-card-label">[ Full-Stack App ]</span>
+                    <span class="mc-card-sub">React &middot; Node &middot; Deploy</span>
+                </button>
+
+                <button class="mc-card" id="mc-security" onclick="mcSelectCategory(this,'Cyber Security Audit')">
+                    <div class="mc-scan"></div>
+                    <i class="fas fa-shield-alt"></i>
+                    <span class="mc-card-label">[ Cyber Security Audit ]</span>
+                    <span class="mc-card-sub">Pentest &middot; Recon &middot; Report</span>
+                </button>
+
+                <button class="mc-card" id="mc-pyauto" onclick="mcSelectCategory(this,'Python Automation')">
+                    <div class="mc-scan"></div>
+                    <i class="fab fa-python"></i>
+                    <span class="mc-card-label">[ Python Automation ]</span>
+                    <span class="mc-card-sub">Bots &middot; Scrapers &middot; Scripts</span>
+                </button>
+
+                <button class="mc-card" id="mc-cloud" onclick="mcSelectCategory(this,'Cloud Migration')">
+                    <div class="mc-scan"></div>
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    <span class="mc-card-label">[ Cloud Migration ]</span>
+                    <span class="mc-card-sub">AWS &middot; Azure &middot; DevOps</span>
+                </button>
+
+            </div>
+
+            <!-- Step 2: Terminal Input Form (always visible) -->
+            <div id="mc-form-area" class="mc-form-area" data-aos="fade-up" data-aos-delay="250">
+                <div class="mc-terminal glass-panel">
+
+                    <!-- Terminal chrome bar -->
+                    <div class="terminal-header"
+                        style="justify-content:flex-start; padding:11px 15px; border-bottom:1px solid rgba(0,240,255,0.18); position:relative; overflow:hidden;">
+                        <span class="terminal-btn red"></span>
+                        <span class="terminal-btn yellow"></span>
+                        <span class="terminal-btn green"></span>
+                        <span class="terminal-title" style="margin-left:10px;">root@client: ~/new_project</span>
+                        <span id="mc-module-badge" class="mc-badge"></span>
+                    </div>
+
+                    <!-- Animated scanner overlay -->
+                    <div class="mc-form-scanner"></div>
+
+                    <div class="terminal-body" style="padding:28px 30px 32px; position:relative;">
+
+                        <p class="mc-cmd-line">
+                            &gt; <span class="neon-text-blue">init</span> --module
+                            <span id="mc-cmd-label" class="neon-text-purple" style="font-weight:bold;"></span>
+                        </p>
+                        <p class="mc-cmd-line" style="margin-bottom:28px;">
+                            &gt; <span class="neon-text-blue">fill</span> client_brief.json
+                        </p>
+
+                        <!-- Client Identity -->
+                        <div class="mc-field">
+                            <label class="mc-label">
+                                <span class="mc-prompt">[root@client: ~]$</span> client_identity
+                            </label>
+                            <input type="text" id="mc-name" class="mc-input" placeholder="Your full name..."
+                                autocomplete="off">
+                        </div>
+
+                        <!-- Project Specs -->
+                        <div class="mc-field">
+                            <label class="mc-label">
+                                <span class="mc-prompt">[root@client: ~]$</span> project_specs
+                            </label>
+                            <textarea id="mc-specs" class="mc-textarea" rows="4"
+                                placeholder="Describe your project — requirements, timeline, budget..."></textarea>
+                        </div>
+
+                        <!-- Deploy Button -->
+                        <div class="mc-actions">
+                            <button onclick="mcDeployMessage()" class="mc-deploy-btn" id="mc-deploy-btn">
+                                <i class="fab fa-whatsapp"></i>&nbsp;&nbsp;Deploy Message
+                            </button>
+                            <span class="mc-wa-hint">
+                                <i class="fas fa-lock" style="color:#27c93f; font-size:0.75rem;"></i>
+                                Opens WhatsApp with a pre-filled message
+                            </span>
+                        </div>
+
+                        <!-- Validation warning -->
+                        <p id="mc-warn" class="mc-warn" style="display:none;">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            [WARN]: Select a project category before deploying.
+                        </p>
+
+                    </div><!-- /terminal-body -->
+                </div><!-- /mc-terminal -->
+            </div><!-- /mc-form-area -->
+
+        </div><!-- /mc-container -->
+    </section>
+    <!-- ========== END MISSION CONTROL ========== -->
+
+    <footer id="contact">
+        <div class="glass-footer container" data-aos="fade-up">
+            <h2
+                style="margin-bottom: 2rem; font-family: var(--font-display); color: var(--text-main); font-size: 2rem;">
+                <span class="terminal-prompt">></span> INITIATE_CONTACT
+            </h2>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/its_almash_212/?__pwa=1" class="social-icon" target="_blank"
+                    aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/almash-pinjari-90b80a389?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                    class="social-icon" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/Almashkhan7860" class="social-icon" target="_blank" aria-label="GitHub"><i
+                        class="fab fa-github"></i></a>
+                <a href="https://www.youtube.com/@Almashcoder" class="social-icon" target="_blank"
+                    aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+
+            <div class="contact-action">
+                <a href="https://wa.me/919022256589" class="btn wa-btn cyber-tel-btn pulse-btn" target="_blank">
+                    <i class="fas fa-terminal"></i> INIT_CALL: +91 9022256589
+                </a>
+            </div>
+
+            <p style="margin-top: 3rem; color: #a8b2d1; font-size: 0.9rem;">> SYSTEM_SHUTDOWN // &copy; 2024</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Terminal Button -->
+    <a href="#" class="back-to-top" aria-label="Back to top"
+        style="position: fixed; bottom: 30px; right: 30px; background: rgba(5,5,10,0.8); border: 1px solid var(--neon-blue); color: var(--neon-blue); width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; font-family: var(--font-terminal); font-size: 1.2rem; font-weight: bold; border-radius: 10px; text-decoration: none; z-index: 1000; transition: all 0.3s; opacity: 0.8; box-shadow: 0 0 10px rgba(0, 240, 255, 0.2);">
+        >_
+    </a>
+
+    <!-- Scripts -->
+    <!-- AOS Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Typed JS -->
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <!-- Vanilla Tilt -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+
+    <!-- Particles JS Library -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script>
+        (function () {
+            // Replace with your actual EmailJS Public Key after signing up at emailjs.com
+            emailjs.init({ publicKey: 'YOUR_EMAILJS_PUBLIC_KEY' });
+        })();
+    </script>
+
+    <!-- Custom Web App Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
